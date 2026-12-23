@@ -42,7 +42,7 @@ export function FeaturedCard({ project }: { project: Project }) {
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1.5 text-sm font-medium text-amber-400 transition-colors hover:text-amber-300"
           >
-            Ver demo <FiArrowUpRight />
+            Ver site <FiArrowUpRight />
           </a>
         )}
         {project.codeUrl && (

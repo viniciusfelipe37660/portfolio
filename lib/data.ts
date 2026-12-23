@@ -9,6 +9,22 @@ export type Project = {
 
 export const featuredProjects: Project[] = [
   {
+    name: "Uptime Monitor",
+    description:
+      "Monitora sites e avisa no Discord quando um cai. Confirma a queda antes de avisar, registra incidentes e tem página pública de status.",
+    stack: ["NestJS", "Next.js", "PostgreSQL", "Prisma", "Docker", "Terraform"],
+    demoUrl: "https://uptime-monitor-frontend-two.vercel.app/status/meus-sites-vinicius",
+    codeUrl: "https://github.com/viniciusfelipe37660/uptime-monitor-backend",
+  },
+  {
+    name: "QR Check-in",
+    description:
+      "Inscrição e check-in de eventos com QR code assinado no servidor. A câmera do celular confirma a entrada, e o banco garante que cada ingresso vale uma vez só.",
+    stack: ["Next.js", "React", "TypeScript", "PostgreSQL", "Prisma"],
+    demoUrl: "https://qrcode-tan-ten.vercel.app",
+    codeUrl: "https://github.com/viniciusfelipe37660/qrcode",
+  },
+  {
     name: "Job Hunt Copilot",
     description:
       "SaaS completo para organizar a busca por emprego: Kanban de candidaturas com IA (Claude) extraindo skills de vagas e sugerindo bullets de currículo sob medida. Backend desacoplado, deploy real em produção.",
@@ -33,6 +49,9 @@ export const featuredProjects: Project[] = [
     demoUrl: "https://traven.com.br",
     note: "Projeto em equipe · Net Sistemas",
   },
+];
+
+export const otherProjects: Project[] = [
   {
     name: "Member Management System",
     description:
@@ -46,42 +65,6 @@ export const featuredProjects: Project[] = [
       "Sistema de autenticação orientado a produção: verificação de e-mail obrigatória, reset de senha, rate limiting persistido em banco e rotas protegidas — tudo containerizado.",
     stack: ["Next.js", "Prisma", "PostgreSQL", "Better Auth", "Docker"],
     codeUrl: "https://github.com/viniciusfelipe37660/user-registration",
-  },
-];
-
-export const otherProjects: Project[] = [
-  {
-    name: "FitPulse",
-    description:
-      "Landing page de personal trainer com calculadora de IMC funcional e recomendação personalizada.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    codeUrl: "https://github.com/viniciusfelipe37660/fitpulse",
-  },
-  {
-    name: "TaskFlow",
-    description: "Landing page de produto SaaS de gestão de tarefas.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    codeUrl: "https://github.com/viniciusfelipe37660/taskflwo",
-  },
-  {
-    name: "Bella Cucina",
-    description:
-      "Landing page de restaurante com cardápio filtrável e SEO avançado (Structured Data).",
-    stack: ["HTML", "CSS", "JavaScript"],
-    codeUrl: "https://github.com/viniciusfelipe37660/bella-cucina",
-  },
-  {
-    name: "BarberPro",
-    description: "Landing page de barbearia com formulário de agendamento.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    codeUrl: "https://github.com/viniciusfelipe37660/barberpro",
-  },
-  {
-    name: "ImóvelPrime",
-    description:
-      "Site institucional de imobiliária com múltiplas interações JavaScript.",
-    stack: ["HTML", "CSS", "JavaScript"],
-    codeUrl: "https://github.com/viniciusfelipe37660/imovel-prime",
   },
 ];
 

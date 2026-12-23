@@ -50,9 +50,9 @@ export function Hero() {
 
         <motion.p variants={item} className="max-w-2xl text-lg text-zinc-400">
           Full-Stack Developer — React, Next.js, Node.js, NestJS · PostgreSQL,
-          Docker, Terraform. Estudante de Análise e Desenvolvimento de Sistemas
-          (Ifes) e desenvolvedor freelancer desde julho de 2025, construindo
-          produtos reais de ponta a ponta: do código à infraestrutura.
+          Docker, Terraform. Desenvolvedor na Net Sistemas desde julho de 2025,
+          onde construo o Traven, um SaaS em produção. Estudante de Análise e
+          Desenvolvimento de Sistemas (Ifes).
         </motion.p>
 
         <motion.div variants={item} className="flex flex-wrap items-center gap-4 pt-2">
